@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1080" role="img" aria-label="Dark anime warrior facing an ink dragon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f5f8"/>
+      <stop offset="0.36" stop-color="#aeb5c2"/>
+      <stop offset="0.62" stop-color="#181b23"/>
+      <stop offset="1" stop-color="#f6f7f5"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="0.42" stop-color="#dfe5ee" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#020306" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="rough">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="9"/>
+      <feDisplacementMap in="SourceGraphic" scale="16"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="1080" fill="url(#bg)"/>
+  <rect width="720" height="1080" fill="url(#mist)"/>
+
+  <g opacity="0.34" stroke="#ffffff" stroke-width="2">
+    <path d="M80 760 C180 690 250 730 360 650 S560 530 690 590" fill="none"/>
+    <path d="M20 880 C170 790 240 870 390 800 S570 720 730 780" fill="none"/>
+    <path d="M70 1000 C210 930 300 980 430 910 S620 830 720 880" fill="none"/>
+  </g>
+
+  <g filter="url(#rough)">
+    <path d="M705 170 C590 65 430 40 295 82 C188 116 82 182 12 255 C122 222 208 218 276 236 C188 280 106 333 42 405 C156 352 282 323 378 331 C300 371 223 424 160 500 C296 421 456 388 650 430 C612 354 552 311 468 294 C555 272 632 236 705 170Z" fill="#050609" opacity="0.96"/>
+    <path d="M52 268 C132 214 220 185 315 178 C240 206 196 245 175 294 C138 285 98 278 52 268Z" fill="#222733" opacity="0.74"/>
+    <path d="M258 234 C365 194 506 205 645 258 C548 258 460 278 381 320 C352 282 314 254 258 234Z" fill="#343946" opacity="0.66"/>
+    <path d="M22 330 C112 302 210 302 318 326 C202 356 115 405 56 472 C80 413 72 373 22 330Z" fill="#11151d" opacity="0.78"/>
+    <path d="M476 110 C410 156 344 190 277 212 C372 183 488 184 626 236 C570 174 520 132 476 110Z" fill="#f6f8fa" opacity="0.18"/>
+  </g>
+
+  <g opacity="0.72">
+    <path d="M22 224 C112 206 178 208 218 232" stroke="#f8fbff" stroke-width="6" fill="none" opacity="0.54"/>
+    <path d="M154 480 C230 418 322 382 432 372" stroke="#f8fbff" stroke-width="5" fill="none" opacity="0.34"/>
+    <path d="M336 118 C410 94 514 102 650 152" stroke="#f8fbff" stroke-width="4" fill="none" opacity="0.26"/>
+  </g>
+
+  <g>
+    <ellipse cx="392" cy="965" rx="178" ry="56" fill="#050609" opacity="0.58" filter="url(#blur)"/>
+    <path d="M392 502 C424 526 444 580 456 664 L536 818 L486 830 L454 742 L470 984 L320 984 L344 746 L308 842 L255 820 L326 664 C336 586 358 528 392 502Z" fill="#030406"/>
+    <circle cx="392" cy="472" r="31" fill="#030406"/>
+    <path d="M362 455 C390 420 434 422 458 452 C420 440 392 440 362 455Z" fill="#030406"/>
+    <path d="M352 520 C314 536 278 568 238 612" stroke="#030406" stroke-width="28" stroke-linecap="round" fill="none"/>
+    <path d="M438 520 C482 548 520 586 560 635" stroke="#030406" stroke-width="28" stroke-linecap="round" fill="none"/>
+    <path d="M16 820 L604 584" stroke="#030406" stroke-width="9" stroke-linecap="round"/>
+    <path d="M18 820 L610 582" stroke="#dce3ef" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+    <path d="M438 468 C470 468 510 486 544 514" stroke="#030406" stroke-width="8" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <g opacity="0.78">
+    <path d="M102 530 C194 500 300 512 394 544" stroke="#ffffff" stroke-width="3" fill="none"/>
+    <path d="M20 600 C150 566 282 580 442 638" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.64"/>
+    <path d="M116 696 C216 650 330 674 462 722" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.54"/>
+  </g>
+
+  <g fill="#ffffff" opacity="0.74">
+    <circle cx="120" cy="152" r="3"/>
+    <circle cx="198" cy="294" r="2"/>
+    <circle cx="582" cy="392" r="3"/>
+    <circle cx="514" cy="728" r="2"/>
+    <circle cx="210" cy="840" r="3"/>
+    <circle cx="620" cy="220" r="2"/>
+  </g>
+
+  <rect width="720" height="1080" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2"/>
+</svg>
