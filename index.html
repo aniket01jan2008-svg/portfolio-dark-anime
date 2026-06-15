@@ -2,229 +2,190 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aniket Yadav | Dark Anime Portfolio</title>
-  <meta name="description" content="Dark anime inspired portfolio for Aniket Yadav, a CS student learning web development, DSA, and software projects.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aniket Yadav - CS student, developer, and problem solver. An immersive dark anime portfolio.">
+  <title>Aniket Yadav | Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20260615-2">
 </head>
 <body>
-  <canvas id="storm-canvas" aria-hidden="true"></canvas>
-  <div class="cursor-aura" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <a class="brand magnetic" href="#home" aria-label="Aniket Yadav home">
-      <span>AY</span>
-      <strong>Aniket</strong>
+  <header class="topbar">
+    <a class="identity magnetic" href="#home" aria-label="Go to home">
+      <span class="identity-mark">AY</span>
+      <span>Aniket Yadav</span>
     </a>
     <nav aria-label="Main navigation">
-      <a class="magnetic" href="#about">About</a>
-      <a class="magnetic" href="#skills">Skills</a>
-      <a class="magnetic" href="#projects">Projects</a>
-      <a class="magnetic" href="#profiles">Profiles</a>
-      <a class="magnetic" href="#contact">Contact</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <a class="icon-button magnetic" href="mailto:aniket01jan2008@gmail.com" aria-label="Send email" title="Send email">
+      <i data-lucide="send"></i>
+    </a>
   </header>
 
   <main>
-    <section id="home" class="hero section">
-      <div class="hero-shade" aria-hidden="true"></div>
-
-      <div class="hero-content reveal">
-        <p class="eyebrow">Dark anime portfolio / CS undergrad / web + DSA</p>
-        <h1>Aniket Yadav</h1>
-        <p class="hero-line">Code. Discipline. Quiet progress.</p>
-        <p class="hero-copy">
-          I am learning web development and data structures while building projects, improving my GitHub, and turning small ideas into useful software.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary magnetic" href="#projects">View Work</a>
-          <a class="button magnetic" href="mailto:aniket01jan2008@gmail.com">Contact Me</a>
+    <section class="chapter hero" id="home" data-chapter="0">
+      <div class="forge-title" aria-hidden="true">
+        <span>Master your</span>
+        <strong id="forge-word">Focus</strong>
+      </div>
+      <div class="hero-copy reveal">
+        <div class="status"><span></span> Available for learning opportunities</div>
+        <p class="kicker">Computer Science / Web / DSA</p>
+        <h1><span>Aniket</span> Yadav</h1>
+        <p class="manifesto">I turn curiosity into code, one deliberate build at a time.</p>
+        <div class="actions">
+          <a class="button primary magnetic" href="#work"><i data-lucide="arrow-down-right"></i> Explore my work</a>
+          <a class="button ghost magnetic" href="https://github.com/aniket01jan2008-svg" target="_blank" rel="noreferrer">
+            <i data-lucide="github"></i> GitHub
+          </a>
         </div>
-
-        <aside class="anime-card hero-card reveal" aria-label="Profile status">
-          <p class="label">Current Arc</p>
-          <h2>Build. Practice. Repeat.</h2>
-          <div class="stat-grid">
-            <div><strong data-count="50">0</strong><span>DSA problems</span></div>
-            <div><strong data-count="4">0</strong><span>Languages</span></div>
-            <div><strong data-count="2029">0</strong><span>Grad year</span></div>
-          </div>
-        </aside>
       </div>
 
-      <aside class="hero-art reveal" aria-label="Dark anime dragon artwork">
-        <div class="art-frame">
-          <img src="assets/hero-dragon.svg" alt="Dark anime warrior facing an ink dragon">
-          <div class="fallback-art" aria-hidden="true">
-            <div class="fallback-dragon"></div>
-            <div class="fallback-warrior"></div>
-            <div class="fallback-sword"></div>
-            <div class="fallback-smoke smoke-one"></div>
-            <div class="fallback-smoke smoke-two"></div>
-          </div>
-          <div class="missing-art">
-            Dragon image slot<br>
-            <strong>assets/hero-dragon.svg</strong>
-          </div>
-          <span class="art-glow"></span>
-        </div>
-      </aside>
+      <div class="hero-index reveal" aria-label="Profile details">
+        <p>Current arc</p>
+        <strong>02</strong>
+        <span>B.Tech CS</span>
+        <span>IIIT Delhi</span>
+        <span>Class of 2029</span>
+      </div>
 
-      <div class="scroll-cue" aria-hidden="true">Scroll</div>
+      <div class="scroll-note"><span></span> Scroll to enter</div>
     </section>
 
-    <section id="about" class="section split-section">
-      <div class="section-copy reveal">
-        <p class="eyebrow">About</p>
-        <h2>Calm profile. Cinematic energy.</h2>
-        <p>
-          I am a computer science student focused on web development and data structures. I know C, C++, Python, and Java, and I am building small projects to learn how real software is planned, written, documented, and shared.
+    <section class="chapter chapter-right" id="about" data-chapter="1">
+      <article class="story reveal">
+        <p class="chapter-number">01 / Origin</p>
+        <p class="kicker">About me</p>
+        <h2>Quiet focus.<br><em>Serious growth.</em></h2>
+        <p class="body-copy">
+          I am a second-year Computer Science student at IIIT Delhi, building my foundation in software development and data structures. I enjoy the moment when a difficult idea finally becomes a working system.
         </p>
-        <p>
-          My current goal is to become consistent with problem solving, build useful beginner-friendly projects, and prepare for internships, hackathons, and technical opportunities.
+        <p class="body-copy">
+          Right now I am learning modern web development, solving DSA problems consistently, and shipping practical projects that make me a better engineer.
         </p>
-      </div>
-
-      <div class="ink-stage reveal" aria-label="Dark anime visual panel">
-        <div class="dragon-smoke"></div>
-        <div class="warrior-silhouette"></div>
-        <div class="slash slash-one"></div>
-        <div class="slash slash-two"></div>
-        <p>Discipline over noise</p>
-      </div>
+        <div class="quote">“Discipline is the bridge between intention and ability.”</div>
+      </article>
     </section>
 
-    <section id="skills" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Skill System</p>
-        <h2>Tools I am leveling up</h2>
+    <section class="chapter skills-chapter" id="skills" data-chapter="2">
+      <div class="section-intro reveal">
+        <p class="chapter-number">02 / Arsenal</p>
+        <p class="kicker">Skills and tools</p>
+        <h2>Built through<br><em>repetition.</em></h2>
       </div>
-
-      <div class="skill-grid">
-        <article class="anime-card skill-card reveal">
-          <span class="skill-orb green"></span>
-          <h3>Programming</h3>
-          <p>C, C++, Python, Java</p>
+      <div class="skill-list">
+        <article class="skill-row reveal">
+          <span>01</span><h3>Languages</h3><p>C, C++, Python, Java</p><i data-lucide="code-2"></i>
         </article>
-        <article class="anime-card skill-card reveal">
-          <span class="skill-orb red"></span>
-          <h3>Web Development</h3>
-          <p>HTML, CSS, JavaScript, React basics</p>
+        <article class="skill-row reveal">
+          <span>02</span><h3>Web</h3><p>HTML, CSS, JavaScript, React</p><i data-lucide="panels-top-left"></i>
         </article>
-        <article class="anime-card skill-card reveal">
-          <span class="skill-orb blue"></span>
-          <h3>Problem Solving</h3>
-          <p>DSA basics, 50+ problems solved</p>
+        <article class="skill-row reveal">
+          <span>03</span><h3>Problem Solving</h3><p>DSA, algorithms, 50+ challenges</p><i data-lucide="brain-circuit"></i>
         </article>
-        <article class="anime-card skill-card reveal">
-          <span class="skill-orb gold"></span>
-          <h3>Workflow</h3>
-          <p>Git, GitHub, VS Code, clean README files</p>
+        <article class="skill-row reveal">
+          <span>04</span><h3>Workflow</h3><p>Git, GitHub, VS Code</p><i data-lucide="git-branch"></i>
         </article>
       </div>
     </section>
 
-    <section class="section visual-gallery" aria-label="Anime inspired visual gallery">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Visual Theme</p>
-        <h2>Panels inspired by the references</h2>
+    <section class="chapter work-chapter" id="work" data-chapter="3">
+      <div class="section-intro reveal">
+        <p class="chapter-number">03 / Missions</p>
+        <p class="kicker">Selected work</p>
+        <h2>Ideas made<br><em>visible.</em></h2>
       </div>
 
-      <div class="panel-grid">
-        <article class="manga-panel panel-dragon reveal">
-          <span>Ink Dragon</span>
-        </article>
-        <article class="manga-panel panel-city reveal">
-          <span>Broken City</span>
-        </article>
-        <article class="manga-panel panel-storm reveal">
-          <span>Storm Blade</span>
-        </article>
-        <article class="manga-panel panel-red reveal">
-          <span>Red Focus</span>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Projects</p>
-        <h2>Work and next builds</h2>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card anime-card reveal">
-          <div class="project-media">
-            <video src="assets/naruto.mp4" autoplay muted loop playsinline></video>
+      <div class="project-stack">
+        <article class="project reveal">
+          <div class="project-visual project-portal" id="career-portal">
+            <canvas id="project-world" aria-label="Interactive 3D Career Link Hub portal"></canvas>
+            <div class="portal-loading">Initializing project portal...</div>
+            <div class="portal-hint"><i data-lucide="move-3d"></i> Move to explore</div>
+            <span class="project-id">01</span>
           </div>
-          <div class="project-body">
-            <p class="label">Live style project</p>
+          <div class="project-copy">
+            <p class="label">Interactive web experience</p>
             <h3>Career Link Hub</h3>
-            <p>Interactive profile page with links, stats, progress meters, animated particles, and coding profiles.</p>
-            <a class="text-link magnetic" href="../career-link-hub/index.html">Open project</a>
+            <p>A polished home for coding profiles, career links, progress stats, and professional identity.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="../career-link-hub/index.html">View project <i data-lucide="arrow-up-right"></i></a>
           </div>
         </article>
 
-        <article class="project-card anime-card reveal">
-          <div class="project-media ghost-media">
-            <span>Next</span>
+        <article class="project project-reverse reveal">
+          <div class="project-visual trade-terminal" id="trade-terminal">
+            <canvas id="trade-world" aria-label="Interactive 3D TradeAI market visualization"></canvas>
+            <div class="trade-overlay">
+              <span><i></i> NSE LIVE</span>
+              <strong id="trade-price">₹2,946.80</strong>
+              <small id="trade-change">+1.84%</small>
+            </div>
+            <div class="trade-hint"><i data-lucide="move-3d"></i> Move to inspect market</div>
+            <span class="project-id">02</span>
           </div>
-          <div class="project-body">
-            <p class="label">Planned build</p>
-            <h3>Student Expense Tracker</h3>
-            <p>Add expenses, categories, totals, filters, charts, and local storage with clean UI.</p>
-            <a class="text-link magnetic" href="mailto:aniket01jan2008@gmail.com">Start soon</a>
+          <div class="project-copy">
+            <p class="label">AI / Fintech system</p>
+            <h3>TradeAI</h3>
+            <p>A full-stack AI paper-trading platform with market data, strategies, backtesting, risk controls, and a Flutter client.</p>
+            <div class="tags"><span>FastAPI</span><span>PyTorch</span><span>Flutter</span></div>
+            <a href="https://github.com/aniket01jan2008-svg" target="_blank" rel="noreferrer">Explore GitHub <i data-lucide="arrow-up-right"></i></a>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="profiles" class="section profiles-section">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Profiles</p>
-        <h2>Find me across the map</h2>
+    <section class="chapter profiles-chapter" data-chapter="4">
+      <div class="profile-art reveal">
+        <img src="assets/berserker-sword.png" alt="Black and white anime warrior raising a giant sword">
+        <span class="art-caption">Strength forged in silence</span>
       </div>
-
-      <div class="profile-links">
-        <a class="profile-tile magnetic reveal" href="https://github.com/aniket01jan2008-svg" target="_blank" rel="noreferrer">
-          <span>GitHub</span>
-          <strong>Repositories and projects</strong>
-        </a>
-        <a class="profile-tile magnetic reveal" href="https://www.linkedin.com/in/aniket-yadav-94061a355/" target="_blank" rel="noreferrer">
-          <span>LinkedIn</span>
-          <strong>Professional profile</strong>
-        </a>
-        <a class="profile-tile magnetic reveal" href="https://leetcode.com/u/Aniket0069/" target="_blank" rel="noreferrer">
-          <span>LeetCode</span>
-          <strong>Problem solving</strong>
-        </a>
-        <a class="profile-tile magnetic reveal" href="https://www.geeksforgeeks.org/user/aniket01jt0b/" target="_blank" rel="noreferrer">
-          <span>GeeksforGeeks</span>
-          <strong>DSA practice</strong>
-        </a>
-      </div>
-    </section>
-
-    <section id="contact" class="section contact-section">
-      <div class="anime-card contact-card reveal">
-        <p class="eyebrow">Final Panel</p>
-        <h2>Let's build the next version.</h2>
-        <p>
-          I am open to beginner-friendly collaborations, learning opportunities, hackathons, and project ideas.
-        </p>
-        <div class="hero-actions">
-          <a class="button primary magnetic" href="mailto:aniket01jan2008@gmail.com">Email</a>
-          <button class="button magnetic" type="button" data-copy="aniket01jan2008@gmail.com">Copy Email</button>
+      <div class="profile-copy reveal">
+        <p class="chapter-number">04 / Network</p>
+        <p class="kicker">Find me online</p>
+        <h2>Track the<br><em>progress.</em></h2>
+        <div class="social-list">
+          <a href="https://github.com/aniket01jan2008-svg" target="_blank" rel="noreferrer"><span>GitHub</span><small>Projects and repositories</small><i data-lucide="arrow-up-right"></i></a>
+          <a href="https://www.linkedin.com/in/aniket-yadav-94061a355/" target="_blank" rel="noreferrer"><span>LinkedIn</span><small>Professional journey</small><i data-lucide="arrow-up-right"></i></a>
+          <a href="https://leetcode.com/u/Aniket0069/" target="_blank" rel="noreferrer"><span>LeetCode</span><small>Problem solving</small><i data-lucide="arrow-up-right"></i></a>
+          <a href="https://www.geeksforgeeks.org/user/aniket01jt0b/" target="_blank" rel="noreferrer"><span>GeeksforGeeks</span><small>DSA practice</small><i data-lucide="arrow-up-right"></i></a>
         </div>
       </div>
+    </section>
+
+    <section class="chapter finale" id="contact" data-chapter="5">
+      <div class="finale-inner reveal">
+        <p class="kicker">The next chapter</p>
+        <h2>Let’s build something<br><em>worth remembering.</em></h2>
+        <p>Open to hackathons, collaborations, internships, and ambitious beginner-friendly projects.</p>
+        <div class="actions">
+          <a class="button primary magnetic" href="mailto:aniket01jan2008@gmail.com"><i data-lucide="mail"></i> Start a conversation</a>
+          <button class="icon-button magnetic" type="button" data-copy="aniket01jan2008@gmail.com" aria-label="Copy email" title="Copy email">
+            <i data-lucide="copy"></i>
+          </button>
+        </div>
+      </div>
+      <footer>
+        <span>Aniket Yadav © 2026</span>
+        <span>Designed with code and conviction</span>
+      </footer>
     </section>
   </main>
 
-  <div class="toast" role="status" aria-live="polite">Copied</div>
-  <script src="script.js"></script>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <div class="toast" role="status" aria-live="polite">Email copied</div>
+
+  <script src="assets/vendor/lucide.min.js"></script>
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="script.js?v=20260615-2"></script>
 </body>
 </html>
